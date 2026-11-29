@@ -74,21 +74,13 @@ I'm **RK**, a self-driven developer who loves turning ideas into working product
 ## 📈 Contribution Activity
 
 <div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=RK-NILOY&bg_color=09090b&color=ff4d4d&line=ef4444&point=ffffff&area=true&area_color=ef4444&hide_border=true" alt="Activity graph" />
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=RK-NILOY&bg_color=09090b&color=ff4d4d&line=ef4444&point=ffffff&area=true&area_color=ef4444&hide_border=true" alt="Contribution activity graph" />
 </div>
 
-## 🐍 Contribution Snake
+<br/>
 
 <div align="center">
-  <img width="95%" src="https://raw.githubusercontent.com/RK-NILOY/RK-NILOY/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" />
-</div>
-
----
-
-## 🏆 Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=RK-NILOY&theme=darkhub&no-frame=true&no-bg=true&margin-w=10&column=7" alt="Trophies" />
+  <img width="85%" src="https://ghchart.rshah.org/ef4444/RK-NILOY" alt="Contribution heatmap" />
 </div>
 
 ---
